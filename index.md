@@ -1,6 +1,6 @@
 <img src="assets/photo1.jpg" alt="My photo" width="200" style="border-radius: 10%;">
 
-_Researcher at Copernicus Science Centre / PhD candidate in Cognitive Neuroscience at Jagiellonian University_  
+_Senior Researcher at Copernicus Science Centre / PhD candidate in Cognitive Neuroscience at Jagiellonian University_  
 
 - **Email:** <anna.meliksetian@kopernik.org.pl> / <anna.meliksetian@doctoral.uj.edu.pl>
 - **OCRID:** [0009-0004-0163-6745](https://orcid.org/0009-0004-0163-6745)  
