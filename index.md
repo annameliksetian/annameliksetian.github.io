@@ -33,7 +33,7 @@ Lomonosov Moscow State University, Moscow, Russia:
 
 ## ACADEMIC SERVICE
 Cognition - International Journal of Cognitive Science:
-- **Ad hoc Reviewer** (2025 – present). *Reviewed submitted articles in the field of psycholinguistics and bilingualism.*
+- **Ad hoc Reviewer** (2025). *Reviewed submitted articles in the field of psycholinguistics and bilingualism.*
 
 Language Matters in Poland - Celebrating 15 years of Psychology of Language and Bilingualism Lab (LangUsta), Jagiellonian University, Poland:
 - **Organizing Committee Member** (Sep 2025). *Selected talks and contributed to designing the scientific program of the conference.*
@@ -55,6 +55,15 @@ Social Camp. Social Camp is a project that aims to support informal education an
 ## CONFERENCE PRESENTATIONS
 
 ### 2026
+
+**Measuring Teachers’ AI Literacy in Poland: Adaptation and Validation of the Artificial Intelligence Literacy Scale for Teachers (AILST).** HumanTech Summit 2026, SWPS University, Warsaw, Poland, Dec 4 (talk).
+
+**Does language proximity modulate language co-activation and language control in multilinguals?** Words in the World International Conference (WOW 2026), McMaster University, Hamilton, Canada (online), Dec 4 (poster).
+
+**Who Does AI Exclude? Accessibility and Inequalities in Education.** Society and Science Conference (SPIN 2026), Science Centre Cogiteon, Kraków, Poland, Sep 8 (talk).
+
+**Live Lab - A Network of Living Research Projects.** Society and Science Conference (SPIN 2026), Science Centre Cogiteon, Kraków, Poland, Sep 7 (talk).
+
 **Does language proximity modulate language co-activation and language control in multilinguals?** 14th International Conference on Third Language Acquisition and Multilingualism (IAM L3), Adam Mickiewicz University, Poznań, Poland, Sep 3 - 5 (talk).
 
 **Does language proximity modulate language co-activation and language control in multilinguals?** 34th Psychological Colloquia of the Polish Academy of Sciences, Jagiellonian University, Kraków, Poland, June 11 (poster).  
